@@ -10,12 +10,12 @@ dotnet run
 
 ## Features
 
-✅ **Custom Middleware Pipeline** - Sequential middleware components with validation and security
-✅ **HTTPS Simulation** - Query parameter-based security validation
-✅ **Input Validation** - Sanitization and validation of user input
-✅ **Authorization Middleware** - Route-based access control
-✅ **Async Request Processing** - Non-blocking request handling
-✅ **Security Best Practices** - XSS prevention and input sanitization
+✅ **Custom Middleware Pipeline** - Sequential middleware components with validation and security  
+✅ **HTTPS Simulation** - Query parameter-based security validation  
+✅ **Input Validation** - Sanitization and validation of user input  
+✅ **Authorization Middleware** - Route-based access control  
+✅ **Async Request Processing** - Non-blocking request handling  
+✅ **Security Best Practices** - XSS prevention and input sanitization  
 
 **Tech Stack:** .NET 9.0 • C# • ASP.NET Core • Kestrel • Middleware Pipeline
 
