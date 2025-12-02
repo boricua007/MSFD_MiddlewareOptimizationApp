@@ -1,0 +1,6 @@
+@MSFD_MiddlewareOptimizationApp_HostAddress = http://localhost:5070
+
+GET {{MSFD_MiddlewareOptimizationApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
